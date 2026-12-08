@@ -1,0 +1,1559 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>
+      Realationship &amp; Vow — School of Marriage, Counselling &amp; Singles
+    </title>
+    <meta
+      name="claude:search"
+      content="Website for a relationship ministry and school: marriage classes, marriage counselling and a singles programme. Includes a bookstore with a working cart, a community activities blog, counselling booking and a portfolio of impact. Resembles a church or NGO site with a shop. Soft pink and light blue romantic look with an animated sunset scene of a couple holding hands."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --g1: #fde0ec;
+        --g2: #eadff5;
+        --g3: #d4e8fa;
+        --glass: rgba(255, 255, 255, 0.72);
+        --alt: rgba(255, 255, 255, 0.5);
+        --bg: #fbf6f8;
+        --card: #fff;
+        --ink: #241829;
+        --mute: #6b5b72;
+        --plum: #3b1d4a;
+        --rose: #a3243b;
+        --lilac: #efe4f2;
+        --line: #e4d6ea;
+        --on-plum: #fbf6f8;
+        --d: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif;
+        --b: 'Newsreader', Georgia, serif;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme='light']) {
+          --g1: #2e1630;
+          --g2: #231a3a;
+          --g3: #16263f;
+          --glass: rgba(23, 16, 27, 0.75);
+          --alt: rgba(255, 255, 255, 0.05);
+          --bg: #17101b;
+          --card: #221829;
+          --ink: #f3eaf6;
+          --mute: #b9a6c2;
+          --plum: #d9b8e6;
+          --rose: #ff7f95;
+          --lilac: #2c1f35;
+          --line: #3d2d48;
+          --on-plum: #17101b;
+          color-scheme: dark;
+        }
+      }
+      :root[data-theme='dark'] {
+        --g1: #2e1630;
+        --g2: #231a3a;
+        --g3: #16263f;
+        --glass: rgba(23, 16, 27, 0.75);
+        --alt: rgba(255, 255, 255, 0.05);
+        --bg: #17101b;
+        --card: #221829;
+        --ink: #f3eaf6;
+        --mute: #b9a6c2;
+        --plum: #d9b8e6;
+        --rose: #ff7f95;
+        --lilac: #2c1f35;
+        --line: #3d2d48;
+        --on-plum: #17101b;
+        color-scheme: dark;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 70px;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        background-image: linear-gradient(
+          135deg,
+          var(--g1) 0%,
+          var(--g2) 50%,
+          var(--g3) 100%
+        );
+        background-attachment: fixed;
+        color: var(--ink);
+        font: 18px/1.6 var(--b);
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--d);
+        line-height: 1.1;
+        margin: 0 0 0.5em;
+        color: var(--plum);
+      }
+      h1 {
+        font-size: clamp(2.4rem, 6vw, 4.4rem);
+        letter-spacing: -0.02em;
+        font-weight: 800;
+      }
+      h2 {
+        font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+        font-weight: 700;
+      }
+      h3 {
+        font-size: 1.2rem;
+      }
+      p {
+        margin: 0 0 1em;
+        max-width: 68ch;
+      }
+      a {
+        color: inherit;
+      }
+      .w {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      section {
+        padding: 72px 0;
+      }
+      .alt {
+        background: var(--alt);
+      }
+      .scene {
+        margin: 0;
+        position: relative;
+        overflow: hidden;
+        border-radius: 24px;
+        aspect-ratio: 5/6;
+        width: 100%;
+        max-width: 400px;
+        justify-self: center;
+        box-shadow: 0 20px 50px rgba(163, 36, 59, 0.2);
+      }
+      .scene svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+        transform-origin: 50% 70%;
+        animation: drift 16s ease-in-out infinite alternate;
+      }
+      .scene figcaption {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 28px 18px 14px;
+        color: #fff;
+        font-family: var(--d);
+        font-weight: 700;
+        background: linear-gradient(transparent, rgba(59, 29, 74, 0.7));
+      }
+      .scene .h {
+        animation: rise var(--d) linear infinite;
+        animation-delay: var(--w);
+      }
+      .scene .sun {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: glow 6s ease-in-out infinite;
+      }
+      @keyframes drift {
+        to {
+          transform: scale(1.08);
+        }
+      }
+      @keyframes glow {
+        50% {
+          transform: scale(1.08);
+          opacity: 1;
+        }
+      }
+      @keyframes rise {
+        0% {
+          transform: translate(var(--x), 450px) scale(var(--s));
+          opacity: 0;
+        }
+        15% {
+          opacity: 0.9;
+        }
+        100% {
+          transform: translate(calc(var(--x) + 24px), 80px) scale(var(--s));
+          opacity: 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .scene svg,
+        .scene .h,
+        .scene .sun {
+          animation: none !important;
+        }
+        .scene .h {
+          opacity: 0.7;
+        }
+      }
+      [hidden] {
+        display: none !important;
+      }
+      .band {
+        background: var(--plum);
+        color: var(--on-plum);
+        text-align: center;
+      }
+      .band h2 {
+        color: var(--on-plum);
+      }
+      .band p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .band .btn {
+        background: var(--on-plum);
+        color: var(--plum);
+        margin: 4px;
+      }
+      .sh {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 8px;
+      }
+      .sh a {
+        font-family: var(--d);
+        font-weight: 700;
+        color: var(--rose);
+      }
+      nav a[aria-current] {
+        color: var(--rose);
+        text-decoration: underline;
+        text-underline-offset: 6px;
+      }
+      .lead {
+        font-size: 1.15rem;
+        color: var(--mute);
+      }
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 3px solid var(--rose);
+        outline-offset: 2px;
+      }
+      .btn {
+        display: inline-block;
+        background: var(--plum);
+        color: var(--on-plum);
+        border: 0;
+        border-radius: 999px;
+        padding: 12px 24px;
+        font-family: var(--d);
+        font-weight: 700;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .btn.o {
+        background: none;
+        color: var(--plum);
+        box-shadow: inset 0 0 0 2px var(--plum);
+      }
+      .btn.r {
+        background: var(--rose);
+        color: #fff;
+      }
+      .btn.sm {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: var(--glass);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        height: 62px;
+        overflow-x: auto;
+        white-space: nowrap;
+      }
+      nav .logo {
+        font-family: var(--d);
+        font-weight: 800;
+        color: var(--plum);
+        text-decoration: none;
+        font-size: 1.2rem;
+        margin-right: auto;
+      }
+      nav a {
+        text-decoration: none;
+        font-family: var(--d);
+        font-size: 0.95rem;
+        font-weight: 500;
+      }
+      nav a:hover {
+        color: var(--rose);
+      }
+      #cartBtn {
+        background: var(--plum);
+        color: var(--on-plum);
+        border: 0;
+        border-radius: 999px;
+        padding: 8px 16px;
+        font-family: var(--d);
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .hero {
+        padding: 64px 0 80px;
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 40px;
+        align-items: center;
+      }
+      .hero .btns {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 8px;
+      }
+      .rings {
+        width: 100%;
+        max-width: 380px;
+        justify-self: center;
+      }
+      .grid {
+        display: grid;
+        gap: 20px;
+      }
+      .g3 {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      }
+      .g4 {
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 22px;
+      }
+      .tabs {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 22px;
+      }
+      .tab {
+        border: 2px solid var(--plum);
+        background: none;
+        border-radius: 999px;
+        padding: 8px 18px;
+        font-family: var(--d);
+        font-weight: 700;
+        color: var(--plum);
+        cursor: pointer;
+      }
+      .tab[aria-selected='true'] {
+        background: var(--plum);
+        color: var(--on-plum);
+      }
+      .prog {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 28px;
+      }
+      .prog ul {
+        padding-left: 1.1em;
+        margin: 0 0 1em;
+      }
+      .facts {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 22px;
+      }
+      .facts dt {
+        font-family: var(--d);
+        font-weight: 700;
+        color: var(--rose);
+        font-size: 0.9rem;
+      }
+      .facts dd {
+        margin: 0 0 12px;
+      }
+      .stat b {
+        font-family: var(--d);
+        font-size: 2.6rem;
+        color: var(--rose);
+        display: block;
+        line-height: 1;
+      }
+      .tl {
+        border-left: 3px solid var(--rose);
+        padding-left: 20px;
+        margin: 0;
+      }
+      .tl div {
+        margin-bottom: 18px;
+      }
+      .tl b {
+        font-family: var(--d);
+        color: var(--plum);
+      }
+      q {
+        font-style: italic;
+      }
+      .fb {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 22px;
+      }
+      .chip {
+        border: 1px solid var(--line);
+        background: var(--card);
+        border-radius: 999px;
+        padding: 6px 14px;
+        cursor: pointer;
+        font-family: var(--d);
+        font-size: 0.9rem;
+      }
+      .chip[aria-pressed='true'] {
+        background: var(--rose);
+        color: #fff;
+        border-color: var(--rose);
+      }
+      .cover {
+        aspect-ratio: 3/4;
+        border-radius: 4px 10px 10px 4px;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        color: #fff;
+        font-family: var(--d);
+        font-weight: 800;
+        font-size: 1.25rem;
+        line-height: 1.1;
+        box-shadow: inset 8px 0 0 rgba(0, 0, 0, 0.22);
+        margin-bottom: 14px;
+      }
+      .cover small {
+        font-weight: 500;
+        font-size: 0.75rem;
+        opacity: 0.85;
+      }
+      .book h3 {
+        margin-bottom: 2px;
+      }
+      .book .meta {
+        color: var(--mute);
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+      }
+      .book .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: auto;
+      }
+      .price {
+        font-family: var(--d);
+        font-weight: 800;
+        color: var(--plum);
+        font-size: 1.15rem;
+      }
+      .book {
+        display: flex;
+        flex-direction: column;
+      }
+      .post .tag {
+        font-family: var(--d);
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: var(--rose);
+      }
+      .post time {
+        color: var(--mute);
+        font-size: 0.9rem;
+        display: block;
+        margin-bottom: 6px;
+      }
+      .post .more {
+        display: none;
+      }
+      .post.open .more {
+        display: block;
+      }
+      .post button {
+        background: none;
+        border: 0;
+        color: var(--plum);
+        font-family: var(--d);
+        font-weight: 700;
+        cursor: pointer;
+        padding: 0;
+        text-decoration: underline;
+      }
+      form label {
+        display: block;
+        font-family: var(--d);
+        font-weight: 500;
+        font-size: 0.9rem;
+        margin-bottom: 12px;
+      }
+      form input,
+      form select,
+      form textarea {
+        display: block;
+        width: 100%;
+        margin-top: 4px;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--card);
+      }
+      .two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .ok {
+        background: var(--lilac);
+        border-left: 4px solid var(--rose);
+        padding: 14px 18px;
+        border-radius: 8px;
+        margin-top: 14px;
+      }
+      .err {
+        color: var(--rose);
+        font-size: 0.9rem;
+        min-height: 1.2em;
+      }
+      #drawer {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: min(420px, 100%);
+        background: var(--bg);
+        border-left: 1px solid var(--line);
+        z-index: 40;
+        transform: translateX(100%);
+        transition: transform 0.25s;
+        display: flex;
+        flex-direction: column;
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      #drawer.open {
+        transform: none;
+      }
+      #drawer .hd,
+      #drawer .ft {
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--line);
+      }
+      #drawer .ft {
+        border: 0;
+        border-top: 1px solid var(--line);
+      }
+      #drawer .bd {
+        flex: 1;
+        overflow: auto;
+        padding: 16px 20px;
+      }
+      .hd {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .ci {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .q button {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        border: 1px solid var(--line);
+        background: var(--card);
+        cursor: pointer;
+      }
+      #scrim {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: 30;
+        display: none;
+      }
+      #scrim.on {
+        display: block;
+      }
+      footer {
+        background: var(--plum);
+        color: var(--on-plum);
+        padding: 48px 0 32px;
+      }
+      footer h3 {
+        color: var(--on-plum);
+      }
+      footer a {
+        display: block;
+        text-decoration: none;
+        opacity: 0.85;
+      }
+      @media (max-width: 760px) {
+        .scene {
+          max-width: 300px;
+        }
+        .hero,
+        .prog,
+        .two {
+          grid-template-columns: 1fr;
+        }
+        .rings {
+          max-width: 240px;
+        }
+        section {
+          padding: 52px 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="w">
+        <nav>
+          <a class="logo" href="#home">Hearth &amp; Vow</a>
+          <a href="#programmes">Programmes</a><a href="#our-work">Our work</a
+          ><a href="#bookstore">Bookstore</a><a href="#community">Community</a
+          ><a href="#book-session">Book a session</a
+          ><a href="#contact">Contact</a>
+          <button id="cartBtn" aria-label="Open cart">
+            Cart (<span id="cc">0</span>)
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <div class="w hero" data-v="home">
+        <div>
+          <h1>Love is learned, tended and, when it hurts, mended.</h1>
+          <p class="lead">
+            Hearth &amp; Vow is a school and counselling centre for people
+            preparing for marriage, living in one, or still waiting for the
+            right person. We teach, we listen and we walk with you.
+          </p>
+          <div class="btns">
+            <a class="btn" href="#book-session">Book a counselling session</a
+            ><a class="btn o" href="#bookstore">Browse the bookstore</a>
+          </div>
+        </div>
+        <figure
+          class="scene"
+          role="img"
+          aria-label="Animated scene of a couple holding hands at sunset while hearts float upward"
+        >
+          <svg viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f6b0ca" />
+                <stop offset=".55" stop-color="#f9d6e3" />
+                <stop offset="1" stop-color="#b9dbf8" />
+              </linearGradient>
+              <path id="ht" d="M0 -6C-10 -18 -26 -2 0 16C26 -2 10 -18 0 -6Z" />
+            </defs>
+            <rect width="400" height="480" fill="url(#sk)" />
+            <circle
+              class="sun"
+              cx="200"
+              cy="290"
+              r="78"
+              fill="#fff4f7"
+              opacity=".8"
+            />
+            <path
+              d="M0 385Q100 355 200 380T400 370V480H0Z"
+              fill="#8fb4de"
+              opacity=".65"
+            />
+            <path d="M0 422Q120 398 220 418T400 412V480H0Z" fill="#3b1d4a" />
+            <g fill="#3b1d4a" stroke="#3b1d4a" stroke-linecap="round">
+              <circle cx="172" cy="298" r="14" stroke="none" />
+              <path
+                stroke="none"
+                d="M172 312C150 330 142 380 136 428H210C202 380 194 330 172 312Z"
+              />
+              <circle cx="230" cy="288" r="15" stroke="none" />
+              <path stroke="none" d="M212 306Q230 298 248 306L252 428H208Z" />
+              <path
+                fill="none"
+                stroke-width="7"
+                d="M184 326Q194 346 203 358M218 322Q216 346 206 358"
+              />
+            </g>
+            <g fill="#e0527a">
+              <g class="h" style="--x: 70px; --d: 9s; --w: 0s; --s: 0.8">
+                <use href="#ht" />
+              </g>
+              <g
+                class="h"
+                style="--x: 300px; --d: 11s; --w: -3s; --s: 1"
+                fill="#7fb0e6"
+              >
+                <use href="#ht" />
+              </g>
+              <g
+                class="h"
+                style="--x: 130px; --d: 10s; --w: -5s; --s: 0.6"
+                fill="#7fb0e6"
+              >
+                <use href="#ht" />
+              </g>
+              <g class="h" style="--x: 250px; --d: 8s; --w: -2s; --s: 0.9">
+                <use href="#ht" />
+              </g>
+              <g class="h" style="--x: 50px; --d: 12s; --w: -8s; --s: 1.1">
+                <use href="#ht" />
+              </g>
+              <g class="h" style="--x: 340px; --d: 9.5s; --w: -6s; --s: 0.7">
+                <use href="#ht" />
+              </g>
+              <g
+                class="h"
+                style="--x: 190px; --d: 13s; --w: -10s; --s: 0.5"
+                fill="#7fb0e6"
+              >
+                <use href="#ht" />
+              </g>
+            </g>
+          </svg>
+          <figcaption>Two people, one story, written together.</figcaption>
+        </figure>
+      </div>
+
+      <section data-v="home">
+        <div class="w prog">
+          <div>
+            <h2>Who we are</h2>
+            <p>
+              Hearth &amp; Vow is a school and counselling centre in Lagos for
+              people at every stage of the relationship journey: preparing,
+              married, struggling or still waiting.
+            </p>
+            <p>
+              Since 2016 we have taught classes, counselled couples, published
+              books and built a community that shows up for one another.
+              Everything we do rests on three beliefs: love can be learned,
+              trust can be rebuilt, and nobody should prepare for marriage
+              alone.
+            </p>
+            <a class="btn o" href="#our-work">See our work</a>
+          </div>
+          <dl class="facts">
+            <dt>Founded</dt>
+            <dd>2016, Victoria Island, Lagos</dd>
+            <dt>Our team</dt>
+            <dd>Certified counsellors and trained facilitators</dd>
+            <dt>Our reach</dt>
+            <dd>1,240 couples, 560 singles and 3,800+ counselling sessions</dd>
+          </dl>
+        </div>
+      </section>
+      <section data-v="home" class="alt">
+        <div class="w">
+          <div class="sh">
+            <h2>Find your place</h2>
+            <a href="#programmes">All programmes</a>
+          </div>
+          <div class="grid g3" id="hp3"></div>
+        </div>
+      </section>
+      <section data-v="home">
+        <div class="w">
+          <div class="sh">
+            <h2>From the bookstore</h2>
+            <a href="#bookstore">Shop all books</a>
+          </div>
+          <div class="grid g4" id="hb"></div>
+        </div>
+      </section>
+      <section data-v="home" class="alt">
+        <div class="w">
+          <div class="sh">
+            <h2>Latest from the community</h2>
+            <a href="#community">All news</a>
+          </div>
+          <div class="grid g3" id="hn"></div>
+        </div>
+      </section>
+      <section data-v="home" class="band">
+        <div class="w">
+          <h2>Not sure where to start?</h2>
+          <p>
+            Tell us where you are. A coordinator will point you to the right
+            class, session or group.
+          </p>
+          <a class="btn" href="#book-session">Book a session</a
+          ><a class="btn" href="#contact">Contact us</a>
+        </div>
+      </section>
+      <section data-v="programmes" class="alt">
+        <div class="w">
+          <h2>Three ways we walk with you</h2>
+          <p class="lead">
+            Choose the season you are in. Every programme is run by trained
+            facilitators and certified counsellors.
+          </p>
+          <div class="tabs" role="tablist" id="ptabs"></div>
+          <div class="prog" id="pbody"></div>
+        </div>
+      </section>
+
+      <section data-v="our-work">
+        <div class="w">
+          <h2>Our work so far</h2>
+          <p class="lead">
+            A short portfolio of what the community has built since we opened
+            our doors.
+          </p>
+          <div class="grid g4" style="margin-bottom: 40px">
+            <div class="card stat">
+              <b>1,240</b>couples graduated from the School of Marriage
+            </div>
+            <div class="card stat">
+              <b>3,800+</b>counselling sessions held, in person and online
+            </div>
+            <div class="card stat">
+              <b>560</b>singles through the Wait Well programme
+            </div>
+            <div class="card stat"><b>14</b>books and workbooks published</div>
+          </div>
+          <div class="grid g3">
+            <div>
+              <h3>Milestones</h3>
+              <div class="tl">
+                <div>
+                  <b>2016</b><br />First pre-marital class meets with eight
+                  couples.
+                </div>
+                <div>
+                  <b>2018</b><br />Counselling centre opens with two licensed
+                  counsellors.
+                </div>
+                <div>
+                  <b>2021</b><br />Online classes launch for couples across
+                  Nigeria and the diaspora.
+                </div>
+                <div>
+                  <b>2024</b><br />Singles programme and Hearth &amp; Vow Press
+                  begin.
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <h3>What couples say</h3>
+              <p>
+                <q
+                  >We argued about money every week. After the course we finally
+                  had words for it, and a plan.</q
+                >
+              </p>
+              <p style="color: var(--mute)">Tolu and Ada, married 3 years</p>
+            </div>
+            <div class="card">
+              <h3>What singles say</h3>
+              <p>
+                <q
+                  >I stopped treating waiting like a wasted season. I now know
+                  what I am building toward.</q
+                >
+              </p>
+              <p style="color: var(--mute)">Chiamaka, Wait Well graduate</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-v="bookstore" class="alt">
+        <div class="w">
+          <h2>The bookstore</h2>
+          <p class="lead">
+            Print copies ship across Nigeria; e-books arrive by email within
+            minutes of confirmation.
+          </p>
+          <div class="fb" id="bf"></div>
+          <div class="grid g4" id="bg"></div>
+        </div>
+      </section>
+
+      <section data-v="community">
+        <div class="w">
+          <h2>Community news</h2>
+          <p class="lead">
+            The latest from our classes, counselling outreach and singles
+            gatherings.
+          </p>
+          <div class="fb" id="pf"></div>
+          <div class="grid g3" id="pg"></div>
+        </div>
+      </section>
+
+      <section data-v="book-session" class="alt">
+        <div class="w prog">
+          <div>
+            <h2>Book a counselling session</h2>
+            <p>
+              Sessions are private. A coordinator will confirm your slot within
+              one working day. Fees can be reduced for couples in hardship; just
+              tell us in the notes.
+            </p>
+            <ul>
+              <li>Individual or couple sessions, 60 minutes</li>
+              <li>In person in Lagos, or online by video call</li>
+              <li>First session is an intake: no judgement, no pressure</li>
+            </ul>
+          </div>
+          <form id="bkf" class="card" novalidate>
+            <div class="two">
+              <label
+                >Full name<input name="n" required autocomplete="name" /></label
+              ><label
+                >Phone or WhatsApp<input name="p" required autocomplete="tel"
+              /></label>
+            </div>
+            <div class="two">
+              <label
+                >Session type<select name="t">
+                  <option>Couple counselling</option>
+                  <option>Pre-marital counselling</option>
+                  <option>Individual counselling</option>
+                  <option>Singles guidance</option>
+                </select></label
+              >
+              <label
+                >Format<select name="f">
+                  <option>In person (Lagos)</option>
+                  <option>Online</option>
+                </select></label
+              >
+            </div>
+            <label>Preferred date<input type="date" name="d" required /></label>
+            <label
+              >Anything we should know? (optional)<textarea
+                name="m"
+                rows="3"
+              ></textarea>
+            </label>
+            <div class="err" id="bke" role="alert"></div>
+            <button class="btn r" type="submit">Request this session</button>
+            <div id="bko" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <section data-v="contact">
+        <div class="w grid g3">
+          <div>
+            <h2>Visit or write</h2>
+            <p>12 Marina Close, Victoria Island, Lagos</p>
+            <p>
+              Classes: Saturdays 10am. Counselling: Monday to Friday, by
+              appointment.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Call or WhatsApp</h3>
+            <p>+234 800 000 0000</p>
+            <h3>Email</h3>
+            <p>hello@hearthandvow.example</p>
+          </div>
+          <div class="card">
+            <h3>In a crisis?</h3>
+            <p>
+              If you or someone at home is in danger, contact local emergency
+              services first. Then reach out to us; we will help you find safe,
+              practical support.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="w grid g3">
+        <div>
+          <h3>Hearth &amp; Vow</h3>
+          <p style="opacity: 0.85">
+            Preparing, strengthening and restoring relationships.
+          </p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="#programmes">Programmes</a><a href="#our-work">Our work</a
+          ><a href="#bookstore">Bookstore</a
+          ><a href="#community">Community news</a
+          ><a href="#book-session">Book a session</a
+          ><a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h3>Join the list</h3>
+          <p style="opacity: 0.85">
+            Class dates and new releases, monthly. No spam.
+          </p>
+          <p id="nl"><button class="btn sm r" id="nlb">Subscribe</button></p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="scrim"></div>
+    <aside id="drawer" aria-label="Shopping cart" aria-hidden="true">
+      <div class="hd">
+        <h3 style="margin: 0">Your cart</h3>
+        <button class="btn o sm" id="cx">Close</button>
+      </div>
+      <div class="bd" id="cb"></div>
+      <div class="ft" id="cf"></div>
+    </aside>
+
+    <script>
+      var P = [
+        {
+          id: 'm',
+          name: 'School of Marriage',
+          sum: 'A 10-week course for engaged and married couples.',
+          body: [
+            'Communication and conflict: how to disagree without damage',
+            'Money, work and family expectations',
+            'Intimacy, trust and spiritual life together',
+            'In-laws, children and the first five years',
+          ],
+          f: {
+            Who: 'Engaged couples and couples married under 10 years',
+            Length: '10 Saturdays, 10am to 1pm',
+            Format: 'In person in Lagos or live online',
+            Fee: '₦45,000 per couple, workbook included',
+            Next: 'Cohort begins 16 January 2027',
+          },
+        },
+        {
+          id: 'c',
+          name: 'Marriage counselling',
+          sum: 'Confidential care from certified counsellors, for couples at any stage.',
+          body: [
+            'Repairing trust after betrayal or broken promises',
+            'Breaking cycles of conflict, silence and resentment',
+            'Pre-marital counselling and premarital assessments',
+            'Support through grief, infertility, illness and relocation',
+          ],
+          f: {
+            Who: 'Couples, or one partner coming alone',
+            Length: '60-minute sessions; most couples attend 6 to 12',
+            Format: 'In person or video call',
+            Fee: '₦15,000 per session; hardship rates available',
+            Next: 'New slots open every Monday',
+          },
+        },
+        {
+          id: 's',
+          name: 'Singles: Wait Well',
+          sum: 'Clarity, healing and preparation for people who hope to marry.',
+          body: [
+            'Knowing yourself: values, attachment and patterns',
+            'Healing from past relationships',
+            'Dating with wisdom and boundaries',
+            'Friendship, purpose and contentment while single',
+          ],
+          f: {
+            Who: 'Unmarried adults 21 and over, including divorced and widowed',
+            Length: '8 weekly evenings plus a monthly meet-up',
+            Format: 'Small groups of 12, in person or online',
+            Fee: '₦20,000, meet-ups free',
+            Next: 'Cohort begins 2 February 2027',
+          },
+        },
+      ];
+      var B = [
+        {
+          n: 'Before You Say I Do',
+          c: 'Marriage',
+          p: 6500,
+          t: 'Print',
+          k: '#3b1d4a',
+          d: 'Twelve conversations every engaged couple must have.',
+        },
+        {
+          n: 'The First Five Years',
+          c: 'Marriage',
+          p: 7000,
+          t: 'Print',
+          k: '#a3243b',
+          d: 'What nobody tells you about early marriage.',
+        },
+        {
+          n: 'Fighting Fair',
+          c: 'Counselling',
+          p: 5500,
+          t: 'E-book',
+          k: '#2f5d62',
+          d: 'Practical tools for conflict that heals.',
+        },
+        {
+          n: 'Healing After Betrayal',
+          c: 'Counselling',
+          p: 8000,
+          t: 'Print',
+          k: '#5b2a6e',
+          d: 'A guided path for both partners after trust breaks.',
+        },
+        {
+          n: 'Wait Well',
+          c: 'Singles',
+          p: 5000,
+          t: 'Print',
+          k: '#b0562f',
+          d: 'Make the single season count.',
+        },
+        {
+          n: 'Know Before You Date',
+          c: 'Singles',
+          p: 5500,
+          t: 'E-book',
+          k: '#1f4e79',
+          d: 'Questions to ask yourself and others, early.',
+        },
+        {
+          n: 'Money and Marriage Workbook',
+          c: 'Workbooks',
+          p: 4500,
+          t: 'Print',
+          k: '#4a6b2a',
+          d: 'Budgets, goals and honest talks, with exercises.',
+        },
+        {
+          n: '52 Weeks: Couple’s Devotional',
+          c: 'Workbooks',
+          p: 6000,
+          t: 'Print',
+          k: '#7a2e4f',
+          d: 'Ten minutes a week to stay close.',
+        },
+      ];
+      var Q = [
+        {
+          t: 'Marriage class',
+          d: '2 Dec 2026',
+          h: 'Cohort 14 graduates 38 couples',
+          s: 'Thirty-eight couples received certificates on Saturday after ten weeks of study.',
+          m: 'Highlights included a live panel with couples married 25 years or more, and a vow-renewal moment. The next cohort opens 16 January.',
+        },
+        {
+          t: 'Singles',
+          d: '28 Nov 2026',
+          h: 'Wait Well hosts its first speed-friendship evening',
+          s: 'Sixty singles met in small circles for conversation, not matchmaking.',
+          m: 'Facilitators guided each circle with questions on values and boundaries. Feedback was warm, so this will now run quarterly.',
+        },
+        {
+          t: 'Counselling',
+          d: '21 Nov 2026',
+          h: 'Free counselling clinic serves 74 people',
+          s: 'Our volunteer counsellors gave a full Saturday to walk-in appointments.',
+          m: 'Most visits were about communication and finances. Anyone who needed longer care was booked into follow-up sessions.',
+        },
+        {
+          t: 'Outreach',
+          d: '14 Nov 2026',
+          h: 'Marriage kits delivered to 120 newlyweds',
+          s: 'Each kit holds a devotional, a date-night card set and a counselling voucher.',
+          m: 'Kits were funded by book sales and donations. Thank you to every reader whose purchase made this possible.',
+        },
+        {
+          t: 'Marriage class',
+          d: '7 Nov 2026',
+          h: 'Fathers’ breakfast tackles shared parenting',
+          s: 'Forty fathers discussed leading at home without dominating it.',
+          m: 'A paediatrician and two counsellors answered questions. A mothers’ evening follows next month.',
+        },
+        {
+          t: 'Singles',
+          d: '30 Oct 2026',
+          h: 'Healing workshop for divorced and widowed adults',
+          s: 'A gentle, closed-door session on grief, hope and starting again.',
+          m: 'Places are limited to protect privacy. A second session is planned for early next year.',
+        },
+      ];
+      var cart = {},
+        $ = function (i) {
+          return document.getElementById(i);
+        },
+        fmt = function (n) {
+          return '₦' + n.toLocaleString('en-NG');
+        };
+
+      // programmes
+      var pt = $('ptabs');
+      function showP(i) {
+        [].forEach.call(pt.children, function (b, j) {
+          b.setAttribute('aria-selected', j == i);
+        });
+        var p = P[i],
+          f = '';
+        for (var k in p.f) f += '<dt>' + k + '</dt><dd>' + p.f[k] + '</dd>';
+        $('pbody').innerHTML =
+          '<div><h3>' +
+          p.name +
+          '</h3><p class=lead>' +
+          p.sum +
+          '</p><p>You will cover:</p><ul>' +
+          p.body
+            .map(function (x) {
+              return '<li>' + x + '</li>';
+            })
+            .join('') +
+          "</ul><a class='btn r' href='#book-session'>Enquire or book</a></div><dl class=facts>" +
+          f +
+          '</dl>';
+      }
+      P.forEach(function (p, i) {
+        var b = document.createElement('button');
+        b.className = 'tab';
+        b.role = 'tab';
+        b.textContent = p.name;
+        b.onclick = function () {
+          showP(i);
+        };
+        pt.appendChild(b);
+      });
+      showP(0);
+
+      // filters
+      function chips(el, list, cb) {
+        el.innerHTML = '';
+        list.forEach(function (x, i) {
+          var b = document.createElement('button');
+          b.className = 'chip';
+          b.textContent = x;
+          b.setAttribute('aria-pressed', i == 0);
+          b.onclick = function () {
+            [].forEach.call(el.children, function (c) {
+              c.setAttribute('aria-pressed', c == b);
+            });
+            cb(x);
+          };
+          el.appendChild(b);
+        });
+      }
+      function showB(c) {
+        $('bg').innerHTML = B.map(function (b, i) {
+          return c == 'All' || b.c == c
+            ? "<article class='card book'><div class=cover style='background:" +
+                b.k +
+                "'><small>" +
+                b.c +
+                '</small><span>' +
+                b.n +
+                '</span><small>Hearth &amp; Vow Press</small></div><h3>' +
+                b.n +
+                '</h3><div class=meta>' +
+                b.t +
+                "</div><p style='font-size:.95rem'>" +
+                b.d +
+                '</p><div class=row><span class=price>' +
+                fmt(b.p) +
+                "</span><button class='btn sm' onclick='add(" +
+                i +
+                ")'>Add to cart</button></div></article>"
+            : '';
+        }).join('');
+      }
+      chips(
+        $('bf'),
+        ['All', 'Marriage', 'Counselling', 'Singles', 'Workbooks'],
+        showB,
+      );
+      showB('All');
+      function showQ(c) {
+        $('pg').innerHTML = Q.map(function (q, i) {
+          return c == 'All' || q.t == c
+            ? "<article class='card post' id=po" +
+                i +
+                '><span class=tag>' +
+                q.t +
+                '</span><time>' +
+                q.d +
+                '</time><h3>' +
+                q.h +
+                '</h3><p>' +
+                q.s +
+                '</p><p class=more>' +
+                q.m +
+                "</p><button onclick='tg(" +
+                i +
+                ",this)'>Read more</button></article>"
+            : '';
+        }).join('');
+      }
+      function tg(i, b) {
+        var o = $('po' + i).classList.toggle('open');
+        b.textContent = o ? 'Show less' : 'Read more';
+      }
+      chips(
+        $('pf'),
+        ['All', 'Marriage class', 'Counselling', 'Singles', 'Outreach'],
+        showQ,
+      );
+      showQ('All');
+
+      // cart
+      function add(i) {
+        cart[i] = (cart[i] || 0) + 1;
+        draw();
+        open_();
+      }
+      function qty(i, d) {
+        cart[i] += d;
+        if (cart[i] < 1) delete cart[i];
+        draw();
+      }
+      function total() {
+        var t = 0;
+        for (var i in cart) t += B[i].p * cart[i];
+        return t;
+      }
+      function open_() {
+        $('drawer').classList.add('open');
+        $('scrim').classList.add('on');
+        $('drawer').setAttribute('aria-hidden', 'false');
+      }
+      function close_() {
+        $('drawer').classList.remove('open');
+        $('scrim').classList.remove('on');
+        $('drawer').setAttribute('aria-hidden', 'true');
+      }
+      $('cartBtn').onclick = open_;
+      $('cx').onclick = close_;
+      $('scrim').onclick = close_;
+      document.addEventListener('keydown', function (e) {
+        if (e.key == 'Escape') close_();
+      });
+      function draw() {
+        var n = 0,
+          h = '';
+        for (var i in cart) {
+          n += cart[i];
+          h +=
+            '<div class=ci><div><b>' +
+            B[i].n +
+            "</b><br><span style='color:var(--mute)'>" +
+            B[i].t +
+            ' · ' +
+            fmt(B[i].p) +
+            "</span></div><div class=q><button onclick='qty(" +
+            i +
+            ",-1)' aria-label='Remove one'>−</button> " +
+            cart[i] +
+            " <button onclick='qty(" +
+            i +
+            ",1)' aria-label='Add one'>+</button></div></div>";
+        }
+        $('cc').textContent = n;
+        $('cb').innerHTML =
+          h ||
+          '<p>Your cart is empty. Add a book from the bookstore to begin.</p>';
+        $('cf').innerHTML = n
+          ? "<p style='display:flex;justify-content:space-between'><b>Total</b><span class=price>" +
+            fmt(total()) +
+            "</span></p><button class='btn r' style='width:100%' onclick='co()'>Checkout</button>"
+          : '';
+      }
+      function co() {
+        $('cb').innerHTML =
+          '<form id=cof novalidate><label>Full name<input name=n required autocomplete=name></label><label>Email<input name=e type=email required autocomplete=email></label><label>Phone<input name=p required autocomplete=tel></label><label>Delivery<select name=dl><option>Lagos delivery (₦2,500)</option><option>Other Nigerian states (₦4,500)</option><option>E-book only (free)</option></select></label><label>Delivery address<textarea name=a rows=2></textarea></label><div class=err id=coe role=alert></div></form>';
+        $('cf').innerHTML =
+          "<button class='btn r' style='width:100%' onclick='pay()'>Place order · " +
+          fmt(total()) +
+          "</button><p style='font-size:.85rem;color:var(--mute);margin:8px 0 0'>We email a secure payment link to confirm your order. Delivery is added to the link.</p>";
+      }
+      function pay() {
+        var f = $('cof');
+        if (
+          !f.n.value.trim() ||
+          !/\S+@\S+\.\S+/.test(f.e.value) ||
+          !f.p.value.trim()
+        ) {
+          $('coe').textContent =
+            'Enter your name, a valid email and a phone number.';
+          return;
+        }
+        if (f.dl.selectedIndex < 2 && !f.a.value.trim()) {
+          $('coe').textContent = 'Add a delivery address for print books.';
+          return;
+        }
+        var ref = 'HV-' + Math.floor(100000 + Math.random() * 900000);
+        cart = {};
+        $('cc').textContent = 0;
+        $('cb').innerHTML =
+          '<div class=ok><b>Order ' +
+          ref +
+          ' received.</b><br>Thank you, ' +
+          f.n.value.split(' ')[0] +
+          '. A payment link is on its way to ' +
+          f.e.value +
+          '.</div>';
+        $('cf').innerHTML =
+          "<button class='btn o' style='width:100%' onclick='close_();draw()'>Continue browsing</button>";
+      }
+      draw();
+
+      // booking
+      $('bkf').onsubmit = function (e) {
+        e.preventDefault();
+        var f = e.target;
+        if (!f.n.value.trim() || !f.p.value.trim() || !f.d.value) {
+          $('bke').textContent =
+            'Enter your name, phone number and a preferred date.';
+          return;
+        }
+        $('bke').textContent = '';
+        $('bko').innerHTML =
+          '<div class=ok><b>Request received.</b> We will confirm your ' +
+          f.t.value.toLowerCase() +
+          ' (' +
+          f.f.value.toLowerCase() +
+          ') for ' +
+          f.d.value +
+          ' within one working day.</div>';
+        f.reset();
+      };
+      $('nlb').onclick = function () {
+        $('nl').innerHTML = '<b>Thank you. You are on the list.</b>';
+      };
+
+      // home snippets
+      $('hp3').innerHTML = P.map(function (p, i) {
+        return (
+          "<article class='card'><h3>" +
+          p.name +
+          '</h3><p>' +
+          p.sum +
+          "</p><p style='color:var(--mute);font-size:.95rem'>" +
+          p.f.Fee +
+          '<br>' +
+          p.f.Next +
+          "</p><a class='btn o sm' href='#programmes' onclick='showP(" +
+          i +
+          ")'>Learn more</a></article>"
+        );
+      }).join('');
+      $('hb').innerHTML = [0, 2, 4, 6]
+        .map(function (i) {
+          var b = B[i];
+          return (
+            "<article class='card book'><div class=cover style='background:" +
+            b.k +
+            "'><small>" +
+            b.c +
+            '</small><span>' +
+            b.n +
+            '</span><small>Hearth &amp; Vow Press</small></div><h3>' +
+            b.n +
+            '</h3><div class=row><span class=price>' +
+            fmt(b.p) +
+            "</span><button class='btn sm' onclick='add(" +
+            i +
+            ")'>Add to cart</button></div></article>"
+          );
+        })
+        .join('');
+      $('hn').innerHTML = Q.slice(0, 3)
+        .map(function (q) {
+          return (
+            "<article class='card post'><span class=tag>" +
+            q.t +
+            '</span><time>' +
+            q.d +
+            '</time><h3>' +
+            q.h +
+            '</h3><p>' +
+            q.s +
+            "</p><a href='#community' style='font-weight:700;font-family:var(--d);color:var(--plum)'>Read more</a></article>"
+          );
+        })
+        .join('');
+
+      // page router: each section is its own page, shown by the URL hash
+      var V = [
+          'home',
+          'programmes',
+          'our-work',
+          'bookstore',
+          'community',
+          'book-session',
+          'contact',
+        ],
+        T = {
+          programmes: 'Programmes',
+          'our-work': 'Our work',
+          bookstore: 'Bookstore',
+          community: 'Community news',
+          'book-session': 'Book a session',
+          contact: 'Contact',
+        };
+      function route() {
+        var h = (location.hash || '').slice(1);
+        if (V.indexOf(h) < 0) h = 'home';
+        [].forEach.call(document.querySelectorAll('[data-v]'), function (e) {
+          e.hidden = e.getAttribute('data-v') != h;
+        });
+        [].forEach.call(document.querySelectorAll('nav a'), function (a) {
+          if (a.getAttribute('href') == '#' + h)
+            a.setAttribute('aria-current', 'page');
+          else a.removeAttribute('aria-current');
+        });
+        document.title = (h == 'home' ? '' : T[h] + ' | ') + 'Hearth & Vow';
+        close_();
+        window.scrollTo(0, 0);
+      }
+      window.addEventListener('hashchange', route);
+      route();
+    </script>
+  </body>
+</html>
